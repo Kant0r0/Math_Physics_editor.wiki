@@ -1,4 +1,3 @@
-Welcome to the Math_Physics_editor wiki!
 To do list in order of priority:
 1. Scroll
 2. Add a zoom tool

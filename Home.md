@@ -11,3 +11,4 @@ To do list in order of priority:
 10. Add a drag tool
 11. Add touch screen ui and controls
 12. Add a ‘save equations’ button/screen that saves equations and allows the user to access it later
+13. Optimize everything
